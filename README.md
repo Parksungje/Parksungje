@@ -1,8 +1,16 @@
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Parksungje&show_icons=true&theme=dracula&hide_border=true&title_color=E63946&text_color=FFFFFF&icon_color=A8DADC&bg_color=1D3557&include_all_commits=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parksungje&layout=compact&theme=dracula&hide_border=true&title_color=E63946&text_color=FFFFFF&bg_color=1D3557" height="165" alt="Top Languages" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Parksungje&show_icons=true&hide=commits&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=B0B0B0&icon_color=FFFFFF"
+    height="165"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parksungje&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=B0B0B0&langs_count=6"
+    height="165"
+    alt="Top Languages"
+  />
 </div>
 
 <br>
