@@ -1,0 +1,41 @@
+{
+  "user": "Parksungje",
+  "languages": {
+    "count": 6,
+    "hide": []
+  },
+  "featured": [
+    {
+      "repo": "SocialProject",
+      "description": "Unity 6 narrative sim: screen applicants' documents against each day's hiring rules. Multiple endings."
+    },
+    {
+      "repo": "SuicideSquadTP",
+      "description": "Unity 6 team project: a party game with a dozen minigames like bowling, climbing and soccer."
+    },
+    {
+      "repo": "PortfolioCode",
+      "description": "Code from Zodiac Hunter and Slash The Dungeon: boss patterns, enemy FSMs, A* pathfinding."
+    },
+    {
+      "repo": "Unreal_TPS",
+      "description": "Unreal Engine 5.4 C++ third-person shooter prototype: character, weapon and bullets, enemy AI and animation."
+    },
+    {
+      "repo": "SoloGrd1",
+      "description": "Unity 2D solo game: sweep a flashlight to find hidden prisoners before time runs out. Five stages."
+    },
+    {
+      "repo": "ReviewAgent",
+      "description": "AI agent that rates review credibility by comparing star ratings with the review text. FastAPI."
+    },
+    {
+      "repo": "ChelseaHighlightBot",
+      "description": "Discord bot that posts Chelsea FC match highlights from the Scorebat API. Node.js and discord.js."
+    },
+    {
+      "repo": "Backjoon",
+      "description": "Baekjoon Online Judge solutions in C++, pushed automatically with BaekjoonHub."
+    }
+  ]
+}
