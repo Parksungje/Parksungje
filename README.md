@@ -1,10 +1,18 @@
+<h1 align="center">Parksungje</h1>
+
+<p align="center">
+  Game Developer
+</p>
+
+<hr/>
+
 <h3 align="center">Languages</h3>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cs,cpp&theme=dark" />
 </div>
 
-<br/>
+<hr/>
 
 <h3 align="center">Game Engine</h3>
 
@@ -12,7 +20,7 @@
   <img src="https://skillicons.dev/icons?i=unity&theme=dark" />
 </div>
 
-<br/>
+<hr/>
 
 <h3 align="center">Development Tools</h3>
 
@@ -20,11 +28,12 @@
   <img src="https://skillicons.dev/icons?i=visualstudio,rider,git,github&theme=dark" />
 </div>
 
-<br/><br/>
+<hr/>
 
 <h3 align="center">GitHub Statistics</h3>
 
 <div align="center">
+
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parksungje&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6&card_width=350"
     height="170"
@@ -36,16 +45,7 @@
     height="170"
     alt="GitHub Streak"
   />
+
 </div>
 
-<br/><br/>
-
-<h3 align="center">GitHub Trophies</h3>
-
-<div align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=Parksungje&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=15"
-    width="100%"
-    alt="GitHub Trophies"
-  />
-</div>
+<hr/>
