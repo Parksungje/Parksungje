@@ -1,7 +1,3 @@
-<h1 align="center">
-  <span style="color:#58A6FF;">Parksungje's GITHUB</span>
-</h1>
-
 <hr style="border: 1px solid #30363D;"/>
 
 <h3 align="center">
