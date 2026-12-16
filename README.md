@@ -38,8 +38,14 @@
   />
 </div>
 
-<br/>
+<br/><br/>
+
+<h3 align="center">GitHub Trophies</h3>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Parksungje&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=Parksungje&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=15"
+    width="100%"
+    alt="GitHub Trophies"
+  />
 </div>
