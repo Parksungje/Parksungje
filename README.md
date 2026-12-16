@@ -1,25 +1,35 @@
-<h1 align="center">PARK SUNGJE'S GITHUB</h1>
+<h1 align="center">
+  <span style="color:#58A6FF;">PARK SUNGJE'S GITHUB</span>
+</h1>
 
-<hr/>
+<hr style="border: 1px solid #30363D;"/>
 
-<h3 align="center">Languages</h3>
+<h3 align="center">
+  <span style="color:#58A6FF;">Languages</span>
+</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp&theme=dark" height="40"/>
+  <img src="https://skillicons.dev/icons?i=cs,cpp&theme=dark" height="42"/>
 </p>
 
-<h3 align="center">Game Engines</h3>
+<h3 align="center">
+  <span style="color:#58A6FF;">Game Engines</span>
+</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,unreal&theme=dark" height="40"/>
+  <img src="https://skillicons.dev/icons?i=unity,unreal&theme=dark" height="42"/>
 </p>
 
-<h3 align="center">Development Tools</h3>
+<h3 align="center">
+  <span style="color:#58A6FF;">Development Tools</span>
+</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=visualstudio,rider,git,github&theme=dark" height="40"/>
+  <img src="https://skillicons.dev/icons?i=visualstudio,rider,git,github&theme=dark" height="42"/>
 </p>
 
-<hr/>
+<hr style="border: 1px solid #30363D;"/>
 
-<h3 align="center">GitHub Statistics</h3>
+<h3 align="center">
+  <span style="color:#58A6FF;">GitHub Statistics</span>
+</h3>
 
 <div align="center">
   <img
