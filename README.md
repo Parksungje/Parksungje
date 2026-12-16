@@ -4,10 +4,19 @@
 
 <hr/>
 
-<h3 align="center">Tech Stack</h3>
-
+<h3 align="center">Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,cpp,visualstudio,rider,git,github&theme=dark" height="40" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp&theme=dark" height="40"/>
+</p>
+
+<h3 align="center">Game Engine</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=unity&theme=dark" height="40"/>
+</p>
+
+<h3 align="center">Development Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=visualstudio,rider,git,github&theme=dark" height="40"/>
 </p>
 
 <hr/>
