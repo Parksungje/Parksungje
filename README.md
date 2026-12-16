@@ -1,7 +1,3 @@
-<h2 align="center">Developer Profile</h2>
-
-<br/>
-
 <h3 align="center">Languages</h3>
 
 <div align="center">
@@ -21,9 +17,7 @@
 <h3 align="center">Development Tools</h3>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" />
-  <br/>
-  <p>JetBrains Rider</p>
+  <img src="https://skillicons.dev/icons?i=visualstudio,rider,git,github&theme=dark" />
 </div>
 
 <br/><br/>
@@ -31,7 +25,6 @@
 <h3 align="center">GitHub Statistics</h3>
 
 <div align="center">
-
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parksungje&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6&card_width=350"
     height="170"
@@ -43,7 +36,6 @@
     height="170"
     alt="GitHub Streak"
   />
-
 </div>
 
 <br/>
