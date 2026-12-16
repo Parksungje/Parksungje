@@ -1,25 +1,24 @@
 <h1 align="center">PARK SUNGJE'S GITHUB</h1>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/GAME_DEVELOPMENT-0D1117?style=for-the-badge&logo=unity&logoColor=58A6FF" />
+  <img src="https://img.shields.io/badge/PROGRAMMING-0D1117?style=for-the-badge&logo=csharp&logoColor=58A6FF" />
+</p>
+
+<br/>
+
+<div align="center">
+  <h2>TECH STACK</h2>
+  <p>
+    <img src="https://skillicons.dev/icons?i=cs,cpp,unity,unreal,visualstudio,rider,git,github&theme=dark" />
+  </p>
+</div>
+
+<br/>
+
 <hr/>
 
-<h3 align="center">Languages</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp&theme=dark" height="40"/>
-</p>
-
-<h3 align="center">Game Engines</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,unreal&theme=dark" height="40"/>
-</p>
-
-<h3 align="center">Development Tools</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=visualstudio,rider,git,github&theme=dark" height="40"/>
-</p>
-
-<hr/>
-
-<h3 align="center">GitHub Statistics</h3>
+<h2 align="center">GITHUB STATISTICS</h2>
 
 <div align="center">
   <img
@@ -34,3 +33,19 @@
     alt="GitHub Streak"
   />
 </div>
+
+<br/>
+
+<hr/>
+
+<h2 align="center">PROJECTS</h2>
+
+<div align="center">
+
+  <a href="https://github.com/Parksungje">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Parksungje&repo=SlashTheDungeonCode&theme=github_dark&hide_border=true" />
+  </a>
+
+</div>
+
+<br/>
