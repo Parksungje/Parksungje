@@ -1,11 +1,13 @@
 <h1 align="center">Parksungje</h1>
 
+<p align="center">Game Developer</p>
+
 <hr/>
 
 <h3 align="center">Tech Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,cpp,visualstudio,rider,git,github&theme=dark" height="35" />
+  <img src="https://skillicons.dev/icons?i=unity,cs,cpp,visualstudio,rider,git,github&theme=dark" height="40" />
 </p>
 
 <hr/>
