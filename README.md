@@ -9,7 +9,3 @@
     height="170"
     alt="GitHub Streak"
   />
-
-</div>
-
-<br/>
