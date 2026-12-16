@@ -1,4 +1,4 @@
-<h1 align="center">Parksungje</h1>
+<h1 align="center">PARK SUNGJE'S GITHUB</h1>
 
 <hr/>
 
