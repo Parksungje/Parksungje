@@ -1,35 +1,35 @@
-<h2 align="center">TECH STACK</h2>
+<h1 align="center">Parksungje</h1>
+<hr/>
 
-<br/>
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,cpp&theme=dark" height="40"/>
+</p>
 
-<table align="center" border="0">
-  <tr>
-    <td align="center" valign="middle">
-      <b>Languages</b>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=cs,cpp&theme=dark" height="40"/>
-    </td>
+<h3 align="center">Game Engine</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=unity&theme=dark" height="40"/>
+</p>
 
-    <td align="center" valign="middle">
-      <h1>│</h1>
-    </td>
+<h3 align="center">Development Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=visualstudio,rider,git,github&theme=dark" height="40"/>
+</p>
 
-    <td align="center" valign="middle">
-      <b>Game Engine</b>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=unity&theme=dark" height="40"/>
-    </td>
+<hr/>
 
-    <td align="center" valign="middle">
-      <h1>│</h1>
-    </td>
+<h3 align="center">GitHub Statistics</h3>
 
-    <td align="center" valign="middle">
-      <b>Development Tools</b>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=visualstudio,rider,git,github&theme=dark" height="40"/>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parksungje&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6&card_width=350"
+    height="170"
+    alt="Top Languages"
+  />
 
-<br/>
+  <img
+    src="https://streak-stats.demolab.com?user=Parksungje&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"
+    height="170"
+    alt="GitHub Streak"
+  />
+</div>
