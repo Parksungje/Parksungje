@@ -24,6 +24,26 @@
 <hr style="border: 1px solid #30363D;"/>
 
 <h3 align="center">
+  <span style="color:#58A6FF;">Projects</span>
+</h3>
+
+<div align="center">
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Zodiac Hunter](https://github.com/Parksungje/graduatetdshooter) | 2D top-down shooter roguelite, graduation project (enemy and boss AI, weapons) | Unity 6, Unity Behavior |
+| [2CATS](https://github.com/Parksungje/suicidesquadtp) | Two-player local minigame party game | Unity 6 |
+| [SocialProject](https://github.com/Parksungje/socialproject) | Document-screening sim about hiring discrimination | Unity 6 |
+| [Fisher's Dream](https://github.com/Parksungje/sologrd2) | Solo 3D fishing and aquarium game | Unity 6 |
+| [Unreal TPS](https://github.com/Parksungje/unreal_tps) | Third-person shooter basics in C++ | Unreal Engine 5 |
+| [Review Agent](https://github.com/Parksungje/reviewagent) | AI agent that scores how trustworthy shopping reviews are | Python, FastAPI, Claude API |
+| [Portfolio Code](https://github.com/Parksungje/portfoliocode) | Selected gameplay code from team projects | C# |
+
+</div>
+
+<hr style="border: 1px solid #30363D;"/>
+
+<h3 align="center">
   <span style="color:#58A6FF;">GitHub Statistics</span>
 </h3>
 
