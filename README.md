@@ -19,7 +19,6 @@
 </h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=visualstudio,rider,git,github&theme=dark" height="42"/>
-  <img src="assets/fork.svg" height="42" alt="Fork"/>
 </p>
 
 <hr style="border: 1px solid #30363D;"/>
