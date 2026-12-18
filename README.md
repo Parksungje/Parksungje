@@ -1,5 +1,6 @@
-[![footer](https://capsule-render.vercel.app/api?type=waving&color=4e63d6&height=120&section=footer)
-<hr style="border: 1px solid #30363D;"/>](https://capsule-render.vercel.app/api?type=waving&color=0:4e63d6,100:58A6FF&height=200&section=header&text=Parksungje&desc=Game%20Developer&fontSize=50&animation=fadeIn&fontColor=DDDDDD)
+![header](https://capsule-render.vercel.app/api?type=waving&color=4e63d6&height=200&section=header&text=Parksungje&fontSize=50&animation=fadeIn&fontColor=DDDDDD)
+
+<hr style="border: 1px solid #30363D;"/>
 
 <h3 align="center">
   <span style="color:#58A6FF;">Languages</span>
