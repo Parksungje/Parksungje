@@ -1,7 +1,5 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=4e63d6&height=200&section=header&text=Parksungje&fontSize=50&animation=fadeIn&fontColor=DDDDDD)
 
-<hr style="border: 1px solid #30363D;"/>
-
 <h3 align="center">
   <span style="color:#58A6FF;">Languages</span>
 </h3>
