@@ -20,6 +20,9 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=visualstudio,rider,git,github&theme=dark" height="42"/>
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Fork-0D1117?style=for-the-badge&logo=git&logoColor=F05032" height="28" alt="Fork"/>
+</p>
 
 <hr style="border: 1px solid #30363D;"/>
 
